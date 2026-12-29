@@ -23,6 +23,8 @@ python3 -B source/verify.py
 
 要从源码重建，只需克隆仓库并按[构建说明](source/README.md)执行。构建不读取成品母版。
 
+场景内容比对通过。复渲有少量像素超过 1 级的严格阈值，详见[逐图报告](source/README.md#公开版验收)。
+
 ## 许可与来源
 
 独立制作的建筑可视化作品。房号为场景编号，空间尺寸与光照含估算，不能用作实地测绘或酒店服务信息。自有作品使用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。第三方素材和标识保留各自权利，见[资料来源和还原范围](source/SOURCES.md)。

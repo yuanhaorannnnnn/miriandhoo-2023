@@ -1,0 +1,286 @@
+{
+  "measured_utc": "2026-12-29T17:48:25+00:00",
+  "blender": "4.3.0",
+  "input_files": 230,
+  "manifest": "f20beac87bcf13f85e2356c26f8a1f9706555460a86238a7c9480270d5b48276",
+  "start": "empty scene",
+  "supplied_scene_files": 0,
+  "generated": {
+    "layout": "f6e8ad8ac3bd0e97f8b381a47443752bd2acf6b286ecd2419902f13a3de520c7",
+    "architecture": "a91e0020f68c17d0c42a5dd60cb2dc8ff018aaa2a63a6496f70e8cd93b364121",
+    "canopy": "6fbc51bdc5bd343b6aaeb1ad01a7479215d6c14d110776bbeadb24a5c328e32b",
+    "island": "300e0f4ae25b788106a62b1cb681dc4673648c37af13a9acf61b81271b4bf552",
+    "platter": "daabeaf45e09f1eb3ff6626e43c095d546ef94438a3962bc898c46d82eb142a4"
+  },
+  "stages": {
+    "initial": "d946ad67248196ca464b6bda0bae5a7600c2a23c5482d61c966cc082972b0803",
+    "adjusted": "4c169183e95fc903e891e2e766d816e25bda5fbb32b8ef5b5bfb312d5126422f",
+    "release": "c04bf426491c66d1612eef0366a21cb7408b05b081ccb3fe9aef767fb413583b"
+  },
+  "delivered": "58dfe2138d86934da8656f941f10018c980596042172fc765bab3eb8314c57fc",
+  "identical_file": false,
+  "measured_fields_match": true,
+  "geometry": {
+    "shared_mesh_objects": 1019,
+    "distinct_meshes": 387,
+    "base_vertices": 18041795,
+    "base_faces": 16693331,
+    "materials": 497,
+    "shape_keys": 37,
+    "actions": 784,
+    "collections": 86,
+    "lights": 686,
+    "fonts": [
+      "Bfont Regular"
+    ]
+  },
+  "packed_images": 47,
+  "external": {
+    "sounds": 0,
+    "movie_clips": 0,
+    "linked_libraries": 0,
+    "volumes": 0,
+    "external_cache": 0,
+    "startup_texts": [],
+    "paths": []
+  },
+  "data": {
+    "mesh": {
+      "n": 387,
+      "digest": "b81d0719dfd6fa5c0b7d3fe23e104763f1046549e69c4f1f13187fdec6cbc389",
+      "second": "b81d0719dfd6fa5c0b7d3fe23e104763f1046549e69c4f1f13187fdec6cbc389",
+      "differences": []
+    },
+    "pose": {
+      "n": 9803,
+      "digest": "695f963893090e780450516c1928080907769968c463886254b1d30a5aa61ce2",
+      "second": "695f963893090e780450516c1928080907769968c463886254b1d30a5aa61ce2",
+      "differences": []
+    },
+    "animation": {
+      "n": 784,
+      "digest": "e3517ec80631decd8205ddf3a114d98a9979b98fa16c1712bfcab3491ccc3629",
+      "second": "e3517ec80631decd8205ddf3a114d98a9979b98fa16c1712bfcab3491ccc3629",
+      "differences": []
+    },
+    "shaders": {
+      "n": 500,
+      "digest": "2fac99332bcd8a6b724c73257a59b4f837371cb2cb8a5612bd30f24f87981b4b",
+      "second": "2fac99332bcd8a6b724c73257a59b4f837371cb2cb8a5612bd30f24f87981b4b",
+      "differences": []
+    }
+  },
+  "settings": {
+    "ui": {
+      "count": 5,
+      "digest": "4e637ce222267a66c3ba0c2f3664aa709fe2b08b9af5f8239e30eff5d6efe1d7"
+    },
+    "notes": {
+      "count": 1,
+      "digest": "0a4280eaa74a51b304b41367ef6ee41ea6f6f7e6cbe54f541207345643bc9176"
+    },
+    "choices": {
+      "count": 303,
+      "digest": "e0c991a5e6778704cb9836f656d1bb0e03cc526eba8ebc94781e8ccee2670f9a"
+    },
+    "optics": {
+      "count": 306,
+      "digest": "b95d5eb7510fae5734f47a6ccfd2939bfb585c9f6028047291ec802bba600697"
+    },
+    "lights": {
+      "count": 686,
+      "digest": "d4fdcc0ff4450fe46deb6c14c1ecb615e54e836fcdd9f69a204a8f0b16bd4ee2"
+    },
+    "render": {
+      "count": 3,
+      "digest": "ea2d9b96ccb86fe68281da78f5d868b6403f8e4a80d91b0e64bcbef02b4801b4"
+    },
+    "collections": {
+      "count": 86,
+      "digest": "398e3189880f09baf3cf661930af3ac2780247eea4442a18b99ea54a4e8de889"
+    },
+    "tree": {
+      "count": 9803,
+      "digest": "db8e7ad58cfaf500815919f1f3bf9a32b9582918cbb3b87e5611e62fc7094627"
+    },
+    "surfaces": {
+      "count": 497,
+      "digest": "cc0868421a6b5999d24edc680f67a938789cd62c6a11bae12777f3894116d9ae"
+    }
+  },
+  "timeline": "62f8537e4a60788d94274be959fb918be67a0288ed765503d2187dab13ef9d8e",
+  "generated_sea_fields": 9,
+  "preview": {
+    "first": 16198,
+    "last": 16437,
+    "fps": 24
+  },
+  "exposure_states": 40,
+  "walk": {
+    "route_m": 642.2692,
+    "centres": 9166,
+    "floor_probes": 27498,
+    "body_probes": 64162,
+    "feet": [],
+    "body": {},
+    "large_step": []
+  },
+  "clearance_digest": "499496249d752c784e6bb89d5ea7b350c7c09a3fab7bf8cb75da444be980b6ca",
+  "walk_frames": 12587,
+  "min_margin_m": 0.11567,
+  "plate_contact_points": 12,
+  "render": {
+    "samples": 168,
+    "threshold": 0.0105,
+    "seed": 231223,
+    "unit": "8 bit RGB, absolute channel errors",
+    "photos": [
+      {
+        "file": "01 · 146 的早晨.png",
+        "sha256": "5a5dafbfa7b968447589e852ef1c5872d6e9c0c3ee9876eff5890187c10b8023",
+        "camera": 149,
+        "frame": 436,
+        "stage": "initial",
+        "size": [
+          3840,
+          2160
+        ],
+        "rgb_sha256": "dfbb7317ea93e7ce36a63d9b667192380b9f33eb9296ca217963ca97adac0cd3",
+        "rerender_rgb_sha256": "e995efd58cf0a66d7dbcd9583f96f4cc4954ba3a353b4f5f785d70e7e4876b33",
+        "different_pixels": 536227,
+        "mae": 0.02252934,
+        "peak": 1,
+        "pixels_over_one": 0,
+        "channel_error_histogram": [
+          24322598,
+          560602
+        ]
+      },
+      {
+        "file": "02 · 水上的早餐.png",
+        "sha256": "8baf3c6af90819d0a2c33abc1c5084fca9febc4ac2c3067c7426fba620d8771e",
+        "camera": 71,
+        "frame": 761,
+        "stage": "initial",
+        "size": [
+          2880,
+          3840
+        ],
+        "rgb_sha256": "9e49ca5c33f0083bf953489b9401728afedcdc5f78f6a2d6e2debb16a3f35653",
+        "rerender_rgb_sha256": "dc68eb998e1a75fa7bdf4cc702ef5a8e9ded6786ef80a50bca89a8a93554b224",
+        "different_pixels": 669615,
+        "mae": 0.0213944,
+        "peak": 1,
+        "pixels_over_one": 0,
+        "channel_error_histogram": [
+          32467785,
+          709815
+        ]
+      },
+      {
+        "file": "03 · 起风的时候.png",
+        "sha256": "67ae19eb42bf846dafb282a40c848cac30ae08b8a849ce7a758a313dac3691bf",
+        "camera": 74,
+        "frame": 986,
+        "stage": "initial",
+        "size": [
+          3840,
+          2160
+        ],
+        "rgb_sha256": "23b705ef51df8aa54a88c58e53639ee8aa99dcddd4c1ee15c50f23f95c591ff9",
+        "rerender_rgb_sha256": "92958fcb203e19c093511dbeebf0dd8800088f47835087a660026694fb34f786",
+        "different_pixels": 658102,
+        "mae": 0.02786671,
+        "peak": 1,
+        "pixels_over_one": 0,
+        "channel_error_histogram": [
+          24189787,
+          693413
+        ]
+      },
+      {
+        "file": "04 · 椰树荫下.png",
+        "sha256": "bc20face9c836fd9918f25ca19f8ce5d80281cc1c911100f76932ec68864bf2d",
+        "camera": 265,
+        "frame": 1364,
+        "stage": "initial",
+        "size": [
+          3840,
+          2160
+        ],
+        "rgb_sha256": "e29b3a40553b9fbd6eaf3edd90ccf4824016e25acb3dda01c4ace48170fb4c17",
+        "rerender_rgb_sha256": "159b3648d8923165b9754c462b6a9c6bbb8e707e8d216e9f077a59cf97eb5a2e",
+        "different_pixels": 362829,
+        "mae": 0.01513258,
+        "peak": 2,
+        "pixels_over_one": 2,
+        "channel_error_histogram": [
+          24506657,
+          376539,
+          4
+        ]
+      },
+      {
+        "file": "05 · Hawker 的两人桌.png",
+        "sha256": "b1761a2a37af38ac8147031468cb436b7e10868ed7b5139187eedf3b7346ac90",
+        "camera": 229,
+        "frame": 1668,
+        "stage": "release",
+        "size": [
+          3840,
+          2160
+        ],
+        "rgb_sha256": "8b57ed04deb18b5fb6f0cf984d3abec05b84af73d895eddb74188fca4e5a0afb",
+        "rerender_rgb_sha256": "89d86e0e8b81c56b3f52ae809752da2deeb246ec9120640caa2c8242a2b53541",
+        "different_pixels": 511620,
+        "mae": 0.02136562,
+        "peak": 1,
+        "pixels_over_one": 0,
+        "channel_error_histogram": [
+          24351555,
+          531645
+        ]
+      },
+      {
+        "file": "06 · 入夜的水屋.png",
+        "sha256": "54218b1574c717b314dcec0b5fe0fcbad1f26d2f61663c4d461f3351424268cc",
+        "camera": 207,
+        "frame": 2113,
+        "stage": "initial",
+        "size": [
+          3840,
+          2160
+        ],
+        "rgb_sha256": "d481da954b753b3ce7719dec1d5160b316173618300975dadc9bff1b070ec40d",
+        "rerender_rgb_sha256": "25866ff65c635d8ba7495854d72500f5a00c862729947c39430872be3796911e",
+        "different_pixels": 437988,
+        "mae": 0.01849786,
+        "peak": 2,
+        "pixels_over_one": 1,
+        "channel_error_histogram": [
+          24422915,
+          460284,
+          1
+        ]
+      }
+    ],
+    "strict_rgb_peak_limit": 1,
+    "strict_rgb_passed": false
+  },
+  "comparison_files": {
+    "eye.json": "64e99c7feb15f016c2b096f1dfe677b8bd7e9d0d4c8d7c76ee783c0e9d8b1e96",
+    "edit.json": "2aa9db857bfebc969cd86a845da07633d8d0a0c8b99378de1aa0338552d1b648",
+    "light.json": "f731bb56c2ea17dbbe46c017c7d2a41268aa6f6bcb6bb403ac8e375fe386dc5b",
+    "reference/native-keys.json": "4c8a0679ef66785688c48b0cb10c69f9b003c14eaa3b1758193ca6fb620895f9",
+    "rebuilt/native-keys.json": "4c8a0679ef66785688c48b0cb10c69f9b003c14eaa3b1758193ca6fb620895f9",
+    "supports.json": "b318862a38ab9fbd7767b90f04c6ab46a6ec7cb8c4c0f0e88918854022722180",
+    "grips.json": "007e0f6737dda324a13447e9db4ca0a0bd1c1951ed666a5ce68b3946e6cae59f",
+    "flowers.json": "fce181e2b9718b7cb41703e40aa5a1ca7e9d68fb798bd49bfd3fac94774ef102"
+  },
+  "checks": {
+    "check_release.py": "0fec0c7c82d11405f45f7f5563a1e473e5281516311ef64a3d5dc441c013986a",
+    "inspect.sh": "f097f468e1ba089601e5556e4237fdfcc70c56b16d68c8e3c8385b54b3df6ec7",
+    "verify.py": "1b4bb66434304bfb3d3ebb6d452e93157d29eacca877fb937bee3450a1e95c2c"
+  },
+  "packed_assets_verified": 47
+}
