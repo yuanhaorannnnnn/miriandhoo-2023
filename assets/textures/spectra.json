@@ -1,0 +1,66 @@
+{
+  "lee": {
+    "width": 18.91,
+    "heading": -1.04,
+    "wavelength": 0.745,
+    "inv_gain": 0.7575757575757576,
+    "velocity": 1.0787956458327916,
+    "plane": 1.67
+  },
+  "shelf": {
+    "width": 9.573,
+    "heading": -1.58,
+    "wavelength": 0.287,
+    "inv_gain": 0.7575757575757576,
+    "velocity": 0.6706086954216529,
+    "plane": 1.89
+  },
+  "prism": {
+    "width": 4.121,
+    "heading": -2.28,
+    "wavelength": 0.116,
+    "inv_gain": 0.7575757575757576,
+    "velocity": 0.43025596793502957,
+    "plane": 1.25
+  },
+  "wind": {
+    "width": 2.81,
+    "heading": -1.29,
+    "wavelength": 0.041,
+    "inv_gain": 0.7575757575757576,
+    "velocity": 0.2745069997255803,
+    "plane": 0.57
+  },
+  "film": {
+    "width": 0.979,
+    "heading": -0.86,
+    "wavelength": 0.0187,
+    "inv_gain": 0.7575757575757576,
+    "velocity": 0.23250900778822986,
+    "plane": 0.263
+  },
+  "coping": {
+    "width": 3.511,
+    "heading": -2.43,
+    "wavelength": 0.193,
+    "inv_gain": 0.3067484662576687,
+    "velocity": 0.5511278666165731,
+    "plane": 0.694
+  },
+  "return": {
+    "width": 2.723,
+    "heading": 1.476,
+    "wavelength": 0.115,
+    "inv_gain": 0.3067484662576687,
+    "velocity": 0.4284784034269486,
+    "plane": 0.882
+  },
+  "fingers": {
+    "width": 1.759,
+    "heading": 2.611,
+    "wavelength": 0.043,
+    "inv_gain": 0.3067484662576687,
+    "velocity": 0.27919393474132753,
+    "plane": 0.286
+  }
+}

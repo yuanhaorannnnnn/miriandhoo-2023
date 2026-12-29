@@ -1,0 +1,13 @@
+# The independent master is the asset of the corresponding release.
+*.blend*
+*.npz
+*.so
+*.f32
+__pycache__/
+*.py[cod]
+.work/
+.DS_Store
+
+# Only the required environment texture ships with the scene.
+/references/*
+!/references/sky2.hdr

@@ -1,0 +1,12 @@
+{
+ "key": "e",
+ "gain": 0.1,
+ "diameter": 0.0093,
+ "minimum": 0.012,
+ "maximum": 0.012,
+ "near": 0.0,
+ "far": 1850.0,
+ "wind": 0.0,
+ "control": "285f60aa11deefd108197c18435c9dab5ce0167dc8e415a18b6389fc9448f747",
+ "check": "027ab5912a5824f5777e2e70d5460cd1d179e70c0b11f5462495b39ccf3b732b"
+}

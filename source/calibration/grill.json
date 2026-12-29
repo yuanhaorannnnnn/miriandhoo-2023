@@ -1,0 +1,27 @@
+{
+ "style": "smoke",
+ "script": "b3856e685dba39a120dcbb4f0fcf79697c1dad74e580b944569ff9d50a49cdba",
+ "materials": {
+  "Grilled chicken": [
+   64,
+   118
+  ],
+  "Peanut sauce": [
+   12,
+   33
+  ],
+  "Banana leaf": [
+   12,
+   26
+  ],
+  "Chive tips": [
+   7,
+   22
+  ],
+  "Bamboo / fire-blackened grip": [
+   10,
+   26
+  ]
+ },
+ "library": "477d8d93f4498ca4366fc4b1858d50c91cd9bd9f19e28d6c9f8344a575f2f10c"
+}

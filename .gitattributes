@@ -1,0 +1,7 @@
+# Byte-exact rebuild inputs, including scripts with calibrated SHA-256 values.
+* -text
+*.png binary
+*.jpg binary
+*.exr binary
+*.hdr binary
+*.pdf binary

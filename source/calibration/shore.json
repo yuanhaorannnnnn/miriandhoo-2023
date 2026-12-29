@@ -1,0 +1,31 @@
+{
+ "crossings": 14850,
+ "loops": 43,
+ "picked": 10142,
+ "area_m2": 53271.7,
+ "elevation_m": 1.248,
+ "spacing_m": 0.1700118243884678,
+ "perimeter_m": 996.0992790920328,
+ "vertices": 4774479,
+ "active": 672736,
+ "attribute_sha": "9e722eec3990f861bf7a24c55ee1ccd9433608eefd5340905ae7bb32b42e8710",
+ "mapping": {
+  "triangles": 237960,
+  "border": 0,
+  "reversed": 0,
+  "projected_area_m2": 7939.005546,
+  "area_ratios": [
+   0.7250142,
+   0.8119242,
+   0.9992003,
+   1.2623853,
+   1.6786581
+  ]
+ },
+ "script": "d82e2fb09019724761e77011ef5d10071797bf8e921b4cfc3f42dc302965047a",
+ "coordinates": "2b75adc50d3cad0496541faa6e44a8ca7c72e4d3bbf664ca4f025af2528ee341",
+ "scan": "70286994cada344ba85d7861b544a81a708f872b3387bcc4fb306c9f43a41f22",
+ "generator": "71efbdb2370e56c1fe384ffe532782331936c55d6c60c45b4ac221b0bc858784",
+ "palette": "non-colour",
+ "strength": 1.0
+}
